@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "A piros csocsóm a sarokban",
+    "type": "foosball",
+    "category": "normal",
+    "color": "#c0392b",
+    "status": 8,
+    "position": { "x": 59, "y": 62 },
+    "is-locked": false
+  },
+  {
+    "id": 2,
+    "name": "Nagy biliárd",
+    "type": "snooker",
+    "category": "competition",
+    "color": "#27ae60",
+    "status": 9,
+    "position": { "x": 248, "y": 143 },
+    "is-locked": false
+  },
+  {
+    "id": 3,
+    "name": "Egy másik csocsó",
+    "type": "foosball",
+    "category": "normal",
+    "color": "#7B3F00",
+    "status": 2,
+    "position": { "x": 438, "y": 300 },
+    "is-locked": false
+  },
+  {
+    "id": 4,
+    "name": "Amatőr léghoki",
+    "type": "air-hockey",
+    "category": "kids",
+    "color": "#2980b9",
+    "status": 5,
+    "position": { "x": 59, "y": 320 },
+    "is-locked": false
+  }
+]

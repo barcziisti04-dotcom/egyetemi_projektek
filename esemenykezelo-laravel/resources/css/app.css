@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.site h2 { @apply text-2xl text-sky-700 py-2; }
+.site h3 { @apply text-xl text-sky-700 py-2; }
+.site a { @apply text-sky-600 hover:underline; }
+.site .btn { @apply px-2 py-1 rounded bg-sky-500 hover:bg-sky-400 text-white; }
+.site .btn-danger { @apply px-2 py-1 rounded bg-red-500 hover:bg-red-400 text-white; }
+.site .field-error { @apply text-red-600 text-sm; }
+.site input[type="text"], .site input[type="number"], .site input[type="datetime-local"], .site select {
+    @apply rounded border-gray-300 py-1;
+}
+.site table td, .site table th { @apply px-2 py-1; }

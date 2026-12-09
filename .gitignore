@@ -1,0 +1,23 @@
+# Környezetek és függőségek
+node_modules/
+vendor/
+.venv/
+bin/
+obj/
+.vs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Titkok és helyi beállítások
+.env
+!.env.example
+
+# Generált fájlok, adatbázisok
+dist/
+public/build/
+*.sqlite
+*.db
+*.log
+poseidon-hajoforgalom/data/historical_readings.csv

@@ -1,0 +1,14 @@
+# Egyetemi projektek
+
+Az ELTE Informatikai Karán készült beadandóim válogatása. Minden mappában külön README írja le a projektet, a felhasznált tudást és a futtatás módját.
+
+| Projekt | Tárgy | Technológiák |
+|---|---|---|
+| [Roomlie – asztalfoglaló](roomlie-asztalfoglalo/) | Kliensoldali webprogramozás | React 19, TypeScript, Redux Toolkit, TanStack Query, React Router, dnd-kit, Tailwind CSS |
+| [Project Poseidon – hajóforgalom-monitor](poseidon-hajoforgalom/) | Python | FastAPI, Pydantic v2, pandas, Plotly, pytest, mypy |
+| [Eseménykezelő](esemenykezelo-laravel/) | Szerveroldali webprogramozás | Laravel 13, PHP 8.3, Eloquent, Blade, Tailwind CSS |
+| [Közösségi költségvetés](kozossegi-koltsegvetes-php/) | Webprogramozás | PHP (keretrendszer nélkül), session, JSON tárolás |
+| [Metróépítő játék](metroepito-jatek-js/) | Webprogramozás | Vanilla JavaScript, HTML, CSS |
+| [Mozi jegyfoglaló](mozi-jegyfoglalo-csharp/) | Objektumelvű programozás | C#, .NET 8, Visitor minta, MSTest, UML |
+
+> A futtatási környezetek (`node_modules`, `vendor`, `.venv`) és a generált fájlok nincsenek a repóban. Ezek a projektek README-jében leírt parancsokkal állíthatók elő.

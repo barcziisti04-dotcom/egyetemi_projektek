@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beadando</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title">Budapest Metrói</div>
+        <div id="menu">
+            
+            <div id="name-div">
+                <span>Adja meg a játékos nevét: </span>
+                <input type="text" id="name">
+            </div>
+            <div id="button-div">
+                <button id="start">Start</button>
+                <button id="rules"><a href="rules.html">Játékszabály</a></button>
+            </div>
+        </div>
+
+        <div class="hidden" id="game">
+            <div id="good-luck"></div>
+            <div class="game-container">
+                <div>
+                    <canvas id="map" height="500px" width="500px" style="border: 1px solid black;"></canvas>
+                    <table id="stationsTable">
+                        <tr>
+                            <td data-x="0" data-y="0"></td>
+                            <td data-x="0" data-y="1"></td>
+                            <td data-x="0" data-y="2"></td>
+                            <td data-x="0" data-y="3"></td>
+                            <td data-x="0" data-y="4"></td>
+                            <td data-x="0" data-y="5"></td>
+                            <td data-x="0" data-y="6" class="M3"></td>
+                            <td data-x="0" data-y="7"></td>
+                            <td data-x="0" data-y="8"></td>
+                            <td data-x="0" data-y="9"></td>
+                        </tr>
+                        <tr>
+                            <td data-x="1" data-y="0"></td>
+                            <td data-x="1" data-y="1"></td>
+                            <td data-x="1" data-y="2"></td>
+                            <td data-x="1" data-y="3"></td>
+                            <td data-x="1" data-y="4"></td>
+                            <td data-x="1" data-y="5"></td>
+                            <td data-x="1" data-y="6"></td>
+                            <td data-x="1" data-y="7"></td>
+                            <td data-x="1" data-y="8"></td>
+                            <td data-x="1" data-y="9"></td>
+                        </tr>
+                        <tr>
+                            <td data-x="2" data-y="0"></td>
+                            <td data-x="2" data-y="1"></td>
+                            <td data-x="2" data-y="2"></td>
+                            <td data-x="2" data-y="3"></td>
+                            <td data-x="2" data-y="4"></td>
+                            <td data-x="2" data-y="5"></td>
+                            <td data-x="2" data-y="6"></td>
+                            <td data-x="2" data-y="7"></td>
+                            <td data-x="2" data-y="8"></td>
+                            <td data-x="2" data-y="9"></td>
+                        </tr>
+                        <tr>
+                            <td data-x="3" data-y="0"></td>
+                            <td data-x="3" data-y="1"></td>
+                            <td data-x="3" data-y="2"></td>
+                            <td data-x="3" data-y="3"></td>
+                            <td data-x="3" data-y="4"></td>
+                            <td data-x="3" data-y="5"></td>
+                            <td data-x="3" data-y="6"></td>
+                            <td data-x="3" data-y="7" class="M1"></td>
+                            <td data-x="3" data-y="8"></td>
+                            <td data-x="3" data-y="9"></td>
+                        </tr>
+                        <tr>
+                            <td data-x="4" data-y="0"></td>
+                            <td data-x="4" data-y="1"></td>
+                            <td data-x="4" data-y="2"></td>
+                            <td data-x="4" data-y="3"></td>
+                            <td data-x="4" data-y="4"></td>
+                            <td data-x="4" data-y="5"></td>
+                            <td data-x="4" data-y="6"></td>
+                            <td data-x="4" data-y="7"></td>
+                            <td data-x="4" data-y="8"></td>
+                            <td data-x="4" data-y="9"></td>
+                        </tr>
+                        <tr>
+                            <td data-x="5" data-y="0"></td>
+                            <td data-x="5" data-y="1"></td>
+                            <td data-x="5" data-y="2" class="M2"></td>
+                            <td data-x="5" data-y="3"></td>
+                            <td data-x="5" data-y="4"></td>
+                            <td data-x="5" data-y="5"></td>
+                            <td data-x="5" data-y="6"></td>
+                            <td data-x="5" data-y="7"></td>
+                            <td data-x="5" data-y="8"></td>
+                            <td data-x="5" data-y="9"></td>
+                        </tr>
+                        <tr>
+                            <td data-x="6" data-y="0"></td>
+                            <td data-x="6" data-y="1"></td>
+                            <td data-x="6" data-y="2"></td>
+                            <td data-x="6" data-y="3"></td>
+                            <td data-x="6" data-y="4"></td>
+                            <td data-x="6" data-y="5"></td>
+                            <td data-x="6" data-y="6"></td>
+                            <td data-x="6" data-y="7"></td>
+                            <td data-x="6" data-y="8"></td>
+                            <td data-x="6" data-y="9"></td>
+                        </tr>
+                        <tr>
+                            <td data-x="7" data-y="0"></td>
+                            <td data-x="7" data-y="1"></td>
+                            <td data-x="7" data-y="2"></td>
+                            <td data-x="7" data-y="3"></td>
+                            <td data-x="7" data-y="4" class="M4"></td>
+                            <td data-x="7" data-y="5"></td>
+                            <td data-x="7" data-y="6"></td>
+                            <td data-x="7" data-y="7"></td>
+                            <td data-x="7" data-y="8"></td>
+                            <td data-x="7" data-y="9"></td>
+                        </tr>
+                        <tr>
+                            <td data-x="8" data-y="0"></td>
+                            <td data-x="8" data-y="1"></td>
+                            <td data-x="8" data-y="2"></td>
+                            <td data-x="8" data-y="3"></td>
+                            <td data-x="8" data-y="4"></td>
+                            <td data-x="8" data-y="5"></td>
+                            <td data-x="8" data-y="6"></td>
+                            <td data-x="8" data-y="7"></td>
+                            <td data-x="8" data-y="8"></td>
+                            <td data-x="8" data-y="9"></td>
+                        </tr>
+                        <tr>
+                            <td data-x="9" data-y="0"></td>
+                            <td data-x="9" data-y="1"></td>
+                            <td data-x="9" data-y="2"></td>
+                            <td data-x="9" data-y="3"></td>
+                            <td data-x="9" data-y="4"></td>
+                            <td data-x="9" data-y="5"></td>
+                            <td data-x="9" data-y="6"></td>
+                            <td data-x="9" data-y="7"></td>
+                            <td data-x="9" data-y="8"></td>
+                            <td data-x="9" data-y="9"></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="right-side">
+                    <div id="time">
+                        <span id="min" value="0">0</span>
+                        <span>:</span>
+                        <span id="sec" value="0">0</span>
+                    </div>
+                    <div id="currentLine"></div>
+                    <div>
+                        <button id="pickCard">Kártya húzása</button>
+                        <div id="card">
+                            <div id="cardLetter"></div>
+                            <div id="cardPlatform"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="cards.js"></script>
+    <script src="lines.js"></script>
+    <script src="stations-min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

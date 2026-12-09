@@ -1,0 +1,2 @@
+Pelda Film,90,1000
+Rovidfilm,20,500

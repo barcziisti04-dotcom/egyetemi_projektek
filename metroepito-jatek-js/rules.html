@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Szabályok</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <button><a href="index.html"><< Vissza a játékba</a></button>
+        <div class="title">Játékszabály</div>
+        
+        <h4>Cél:</h4>
+        <span class="rules-text">A játék célja: minél több pontot összegyűjteni</span>
+        <h4>A játék menete:</h4>
+        <span class="rules-text">A játék négy metróvonal megépítéséről szól, ezt négy fordulóban tehetjük meg. Amint végetért egy forduló, összeszámoljuk a pontokat, a játék végén pedig az összpontszámot.</span>
+        <h4>Körök:</h4>
+        <span class="rules-text">Egy forduló  nyolc körből áll. Minden kör elején húzúnk egy kártyát ("Kártya húzása" gombra kattintva), 
+                                és a cél, hogy egy végpontot (forduló elején az adott vonal színes állomása) a kártyán szereplő
+                                 betűjelű állomással összekössük. Válasszuk ki az állomást, és kattintsunk a vele összekötni kívánt állomásra.
+                                <br>
+                                Egy új szakasz csak a szürke rács mentén húzható, NEM haladhat át egy harmadik megállóhelyen, NEM keresztezhet másik szakaszt
+                                nyílt pályán (megállóhelyen igen). Egy-egy szakasz egyszer felhasználható.
+                                <br> A "?"-lel jelzett megálló joker.
+                                <br> Nem kötelező minden körben új szakaszt létrehozni.
+                                <br> A kör végén kattintson a "Kártya húzása" gombra
+                                </span>
+
+        <h4>Pontszámítás: </h4>
+        <span class="rules-text">
+            Fordulók pontjai:<br>
+            <ul>
+                <li>PK = Hány kerületet érintett ez a metróvonal</li>
+                <li>PM = Hány megállóhelyet érint ez a vonal abban a kerületben, ahol a legtöbb megállóhelyet érinti</li>
+                <li>PD = Hányszor kel át a vonal a Duna alatt</li>
+                <li>FP = (PK x PM) + PD : ez a fordulóban szerzett pontszámod</li>
+            </ul>
+            Összpontszám:
+            <ul>
+                <li>Fordulók: Összeadjuk az egyes fordulókban szerzett pontokat Sum(FP) = (FP1 + FP2 + FP3 + FP4)</li>
+                <li>Csomópontok: Összeszámoljuk, hány megállóhelyet érint két külön metróvonal (CSP2), 
+                    hányat érint három külön metróvonal (CSP3) és hányat érint mind a négy metróvonal (CSP4). 
+                    A két metróvonalas csomópontok 2 pontot, a három metróvonalasak 5 pontot, a négy metróvonalasak 
+                    9 pontot érnek (ezek forgalmas csomópontok tehát csomó csomópont pontot érnek).</li>
+                <li>A végső pontszámunk tehát: Sum(FP) + (2 x CSP2) + (5 x CSP3) + (9 x CSP4)</li>
+            </ul>
+        </span>
+        <button><a href="index.html"><< Vissza a játékba</a></button>
+    </div>
+    
+</body>
+</html>

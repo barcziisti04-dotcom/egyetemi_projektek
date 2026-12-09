@@ -1,0 +1,173 @@
+canvas{
+    position: absolute;
+}
+table{
+    border-spacing: 0;
+    position: relative;
+    top: 0;
+    bottom: 0;
+}
+
+button, a{
+    text-decoration: none;
+    width: 300px;
+    height: 50px;
+    color: white;
+    font-size: 25px;
+    font-weight: 900;
+    background-color: orange;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+td{
+    padding: 0;
+    width: 50px;
+    height: 50px;
+}
+td span{
+    margin: 5px 5px;
+    cursor: pointer;
+    font-size: 30px;
+    color: white;
+    font-weight: 900;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.hidden{
+    display: none !important;
+}
+
+.M1 span{
+    background-color: #FFD800;
+}
+
+.M2 span{
+    background-color: #E41F18;
+}
+
+.M3 span{
+    background-color: #005CA5;
+}
+
+.M4 span{
+    background-color: #4CA22F;
+}
+
+body{
+    background-color: orange;
+    color: black;
+    font-weight: 600;
+    font-size: 40px;
+    padding: 100px 0;
+}
+
+.container{
+    background-color: beige;
+    margin: auto;
+    max-width: 1000px;
+    min-width: 930px;
+    border-radius: 10px;
+    padding: 20px;
+    
+}
+
+h4{
+    margin: 10px 0;
+
+}
+
+.title{
+    font-size: 50px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+input{
+    font-size: 40px;
+}
+
+#name-div{
+    margin: 40px auto;
+}
+
+#button-div{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.selected-station{
+    border: 2px solid orange;
+}
+
+.rules-text{
+    font-size: 20px;
+}
+
+.game-container{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#good-luck{
+    margin: 20px 0;
+}
+
+#time{
+    margin: 20px 0;
+}
+
+.M1{
+    color: #FFD800;
+}
+
+.M2{
+    color: #E41F18;
+}
+
+.M3{
+    color: #005CA5;
+}
+
+.M4{
+    color: #4CA22F;
+}
+
+#game{
+    -webkit-user-select: none;
+}
+
+#card{
+    position: relative;
+    bottom: 0;
+    display: flex;
+    justify-content: space-around;
+    border: 2px solid black;
+    width: 400px;
+    height: 47px;
+
+}
+
+#currentLine span{
+    background-color: transparent;
+}
+
+.right-side{
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#pickCard{
+    margin: 20px auto;
+}

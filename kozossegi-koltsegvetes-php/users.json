@@ -1,0 +1,23 @@
+{
+    "6960e97348c80": {
+        "username": "admin",
+        "email": "admin@admin.com",
+        "password": "$2y$12$xPzk.Qct3tWus8kx7T2ZQO2j96rdbd6HlmGJZQsnMNf3VdzZ3SMdK",
+        "admin": 0,
+        "id": "6960e97348c80"
+    },
+    "69639c9cd3b0f": {
+        "username": "GipszJakab",
+        "email": "gipszjakab@beadando.com",
+        "password": "$2y$12$UNoET0q7Xin3bROPmHgqbeAnFBlKLwEyzLorP\/aayIgzz7f8YB0Oq",
+        "admin": 0,
+        "id": "69639c9cd3b0f"
+    },
+    "69639d43821d7": {
+        "username": "P\u00e9ldaJ\u00e1nos",
+        "email": "peldajanos@beadando.com",
+        "password": "$2y$12$NHGYpY2n.TN8eTjjHBc5i.kyiKx86kga4X2BBFk5Iy8SoPu5\/xPue",
+        "admin": 0,
+        "id": "69639d43821d7"
+    }
+}

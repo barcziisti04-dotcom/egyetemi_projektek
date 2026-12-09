@@ -1,0 +1,152 @@
+[
+  {
+    "id": "vessel_rotterdam_001",
+    "location": "POINT(4.4792 51.9225)",
+    "metadata": {
+      "flag_state": "Netherlands",
+      "home_port": "Rotterdam",
+      "vessel_class": "container",
+      "commissioned_date": "2021-04-12"
+    }
+  },
+  {
+    "id": "vessel_rotterdam_002",
+    "location": "POINT(4.4500 51.9000)",
+    "metadata": {
+      "flag_state": "Netherlands",
+      "home_port": "Rotterdam",
+      "vessel_class": "tanker",
+      "commissioned_date": "2019-08-23"
+    }
+  },
+  {
+    "id": "vessel_amsterdam_001",
+    "location": "POINT(4.9041 52.3676)",
+    "metadata": {
+      "flag_state": "Netherlands",
+      "home_port": "Amsterdam",
+      "vessel_class": "bulk_carrier",
+      "commissioned_date": "2020-02-15"
+    }
+  },
+  {
+    "id": "vessel_hamburg_001",
+    "location": "POINT(9.9937 53.5511)",
+    "metadata": {
+      "flag_state": "Germany",
+      "home_port": "Hamburg",
+      "vessel_class": "container",
+      "commissioned_date": "2022-06-30"
+    }
+  },
+  {
+    "id": "vessel_hamburg_002",
+    "location": "POINT(9.9500 53.5400)",
+    "metadata": {
+      "flag_state": "Germany",
+      "home_port": "Hamburg",
+      "vessel_class": "ro_ro",
+      "commissioned_date": "2018-11-10"
+    }
+  },
+  {
+    "id": "vessel_bremerhaven_001",
+    "location": "POINT(8.5800 53.5396)",
+    "metadata": {
+      "flag_state": "Germany",
+      "home_port": "Bremerhaven",
+      "vessel_class": "container",
+      "commissioned_date": "2021-09-04"
+    }
+  },
+  {
+    "id": "vessel_wilhelmshaven_001",
+    "location": "POINT(8.1167 53.5167)",
+    "metadata": {
+      "flag_state": "Germany",
+      "home_port": "Wilhelmshaven",
+      "vessel_class": "tanker",
+      "commissioned_date": "2017-03-22"
+    }
+  },
+  {
+    "id": "vessel_gdansk_001",
+    "location": "POINT(18.6466 54.3520)",
+    "metadata": {
+      "flag_state": "Poland",
+      "home_port": "Gdansk",
+      "vessel_class": "container",
+      "commissioned_date": "2020-07-19"
+    }
+  },
+  {
+    "id": "vessel_gdansk_002",
+    "location": "POINT(18.6700 54.3700)",
+    "metadata": {
+      "flag_state": "Poland",
+      "home_port": "Gdansk",
+      "vessel_class": "bulk_carrier",
+      "commissioned_date": "2016-12-01"
+    }
+  },
+  {
+    "id": "vessel_gdynia_001",
+    "location": "POINT(18.5305 54.5189)",
+    "metadata": {
+      "flag_state": "Poland",
+      "home_port": "Gdynia",
+      "vessel_class": "ro_ro",
+      "commissioned_date": "2019-05-25"
+    }
+  },
+  {
+    "id": "vessel_szczecin_001",
+    "location": "POINT(14.5528 53.4285)",
+    "metadata": {
+      "flag_state": "Poland",
+      "home_port": "Szczecin",
+      "vessel_class": "tanker",
+      "commissioned_date": "2018-04-14"
+    }
+  },
+  {
+    "id": "vessel_copenhagen_001",
+    "location": "POINT(12.5683 55.6761)",
+    "metadata": {
+      "flag_state": "Denmark",
+      "home_port": "Copenhagen",
+      "vessel_class": "container",
+      "commissioned_date": "2022-01-09"
+    }
+  },
+  {
+    "id": "vessel_aarhus_001",
+    "location": "POINT(10.2039 56.1629)",
+    "metadata": {
+      "flag_state": "Denmark",
+      "home_port": "Aarhus",
+      "vessel_class": "container",
+      "commissioned_date": "2020-10-17"
+    }
+  },
+  {
+    "id": "vessel_esbjerg_001",
+    "location": "POINT(8.4517 55.4666)",
+    "metadata": {
+      "flag_state": "Denmark",
+      "home_port": "Esbjerg",
+      "vessel_class": "bulk_carrier",
+      "commissioned_date": "2021-12-03"
+    }
+  },
+  {
+    "id": "vessel_aalborg_001",
+    "location": "POINT(9.9217 57.0488)",
+    "metadata": {
+      "flag_state": "Denmark",
+      "home_port": "Aalborg",
+      "vessel_class": "tanker",
+      "commissioned_date": "2017-08-08"
+    }
+  }
+]
