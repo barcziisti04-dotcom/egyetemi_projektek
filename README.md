@@ -10,6 +10,7 @@ Az ELTE Informatikai Karán készült beadandóim válogatása. Minden mappában
 | [Közösségi költségvetés](kozossegi-koltsegvetes-php/) | Webprogramozás | PHP (keretrendszer nélkül), session, JSON tárolás |
 | [Metróépítő játék](metroepito-jatek-js/) | Webprogramozás | Vanilla JavaScript, HTML, CSS |
 | [Mozi jegyfoglaló](mozi-jegyfoglalo-csharp/) | Objektumelvű programozás | C#, .NET 8, Visitor minta, MSTest, UML |
+| [Mini Transport Tycoon](mini-transport-tycoon-java/) – **csoportos, GitLab** | Szoftvertechnológia | Java 17, Swing, Maven, JUnit 5, SQLite, GitLab CI/CD, helyi LLM |
 | [GO WEST – folyamatkezelés](go-west-folyamatkezeles-c/) | Operációs rendszerek | C, POSIX `fork()` / `pipe()`, fájlkezelés |
 | [QuestLog – küldetésnapló](questlog-python/) | Python | Python OOP, JSON, parancssori felület |
 

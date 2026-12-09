@@ -1,0 +1,11 @@
+# Maven fordítási kimenet (mvn compile/test újra létrehozza)
+target/
+
+# Mentett játékállások (mindenkinél helyi)
+data/saves/
+
+# IntelliJ: személyes és gépfüggő beállítások
+.idea/workspace.xml
+.idea/jsonSchemas.xml
+.idea/shelf/
+*.iml
