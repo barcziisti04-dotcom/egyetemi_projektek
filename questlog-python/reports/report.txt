@@ -1,0 +1,16 @@
+SUCCESS: ADD potion 5
+SUCCESS: ADD fire_resist 2
+SUCCESS: ADD rope 2
+SUCCESS: ADD map 1
+ERROR: Cannot USE 3 sword, only 2 available.
+SUCCESS: ADD shovel 1
+SUCCESS: ADD torch 2
+ERROR: Unknown command 'DROP'.
+SUCCESS: ADD potion 5
+SUCCESS: ADD fire_resist 2
+SUCCESS: ADD rope 2
+SUCCESS: ADD map 1
+ERROR: Cannot use 3 sword, only 2 available.
+SUCCESS: ADD shovel 1
+SUCCESS: ADD torch 2
+ERROR: Unknown command: DROP

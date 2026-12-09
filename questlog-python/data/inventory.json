@@ -1,0 +1,10 @@
+{
+  "sword": 1,
+  "shield": 0,
+  "potion": 0,
+  "torch": 3,
+  "rope": 2,
+  "map": 1,
+  "shovel": 1,
+  "fire_resist": 2
+}

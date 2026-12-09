@@ -1,0 +1,18 @@
+Acs,Modositott nev,44,211351511
+Acs,Teszt Janos,50,+12121212
+Burkolo,Burkolo Janos,50,+12121212
+Burkolo,Burkolo Janos,50,+12121212
+Burkolo,Burkolo Janos,50,+12121212
+Burkolo,Burkolo Janos,50,+12121212
+Burkolo,Burkolo Janos,50,+12121212
+Burkolo,Burkolo Janos,50,+12121212
+Komuves,Melos Jani,55,31561
+Komuves,Teszt Nev,12,222222
+Komuves,Teszt Nev,12,222222
+Komuves,Teszt Nev,12,222222
+Komuves,Teszt Nev,12,222222
+Komuves,Teszt Nev,12,222222
+Komuves,Teszt Nev,12,222222
+Programozo,Uj Nev,22,125150024
+Komuves,Komuvesse Valt Burkolo,101,11231
+Burkolo,Modositott nev,33,33
