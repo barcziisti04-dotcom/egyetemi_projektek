@@ -2,6 +2,8 @@
 
 **Tárgy:** Webprogramozás (ELTE IK) – JavaScript beadandó
 
+**Élő demó:** https://barcziisti04-dotcom.github.io/egyetemi_projektek/metroepito/
+
 Egyszemélyes, böngészőben futó táblás játék. Négy fordulóban négy metróvonalat kell megépíteni a húzott kártyák alapján, az állomásokat összekötve. Minden forduló végén pontozás történik (pl. érintett kerületek száma), a játék végén pedig összesítés. A játékszabály a `rules.html` oldalon olvasható.
 
 ## Felhasznált tudás

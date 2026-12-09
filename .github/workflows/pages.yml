@@ -1,0 +1,59 @@
+name: GitHub Pages
+
+# A böngészőben futtatható (szerver nélküli) projektek élő demója:
+#   /metroepito/  – Metróépítő játék (vanilla JavaScript)
+#   /roomlie/     – Roomlie teremszerkesztő (React, Vite build)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: roomlie-teremszerkeszto-react/package-lock.json
+
+      - name: Roomlie build
+        working-directory: roomlie-teremszerkeszto-react
+        run: |
+          npm ci
+          npm run build
+
+      - name: Oldal összeállítása
+        run: |
+          mkdir -p _site/metroepito _site/roomlie
+          cp pages/index.html _site/
+          cp metroepito-jatek-js/*.html metroepito-jatek-js/*.js metroepito-jatek-js/*.css metroepito-jatek-js/*.json _site/metroepito/
+          cp -r roomlie-teremszerkeszto-react/dist/. _site/roomlie/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
